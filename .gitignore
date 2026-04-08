@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+.mcp.json
+.claude/
+glm_mcp_server.py
